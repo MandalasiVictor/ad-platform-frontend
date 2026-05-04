@@ -1,0 +1,59 @@
+# =========================
+# React / Node
+# =========================
+node_modules/
+build/
+dist/
+.cache/
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# =========================
+# Spring Boot / Java
+# =========================
+target/
+*.log
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# Application config (be careful with secrets)
+application.properties
+application.yml
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# General
+# =========================
+*.swp
+*.swo
+*~
